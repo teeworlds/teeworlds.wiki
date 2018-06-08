@@ -10,6 +10,6 @@ Go forums -> index. You can talk about Teeworld this page also.
  
 You can also download program on http://www.teeworlds.com/ 
  
-So I think that before contact us, it is good play game for talking about teeworld. 
+So I think that before contact us, it is good play game in advance for talking about teeworld. 
  
 Go Teeworld! 
