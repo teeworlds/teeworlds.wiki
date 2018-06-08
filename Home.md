@@ -5,7 +5,8 @@ A retro multiplayer shooter
  
 The documentation can be found on http://www.teeworlds.com/ 
   
-If you have some opinion Teeworld, Go forums -> index. You can talk about Teeworld this page also. 
+If you have some opinion Teeworld.  
+Go forums -> index. You can talk about Teeworld this page also. 
  
 You can also download program on http://www.teeworlds.com/ 
  
